@@ -2,7 +2,7 @@
 
 1. Make sure all final PRs are merged into `devel`
 1. Work on current `devel` branch (don't create separate branch)
-    * run `run_dev.R` to ensure all `.Rd` files are built, increment the pkg version via `usethis::use_version()` using either "patch", "minor", or "major", and then build the doc site using `pkgdown::build_site()`.
+    * run `run_dev.R` to ensure all `.Rd` files are built, increment the pkg version via `usethis::use_version()` using either "patch", "minor", or "major".
     * make sure the `NEWS.md` file is up to date and reads clearly for users. Sometimes bullet points are written in a way that users wouldn't easily understand- try to correct those.
     * make sure there are `testthat` tests for any new functions
     * `git push origin devel`
