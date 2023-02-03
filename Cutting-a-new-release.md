@@ -6,6 +6,7 @@
     * increment the pkg version via `usethis::use_version()` using either "patch", "minor", or "major".
     * make sure the `NEWS.md` file is up to date and reads clearly for users. Sometimes bullet points are written in a way that users wouldn't easily understand- try to correct those.
     * Read through the `README` to see if any updates are needed
+    * update authorship
     * make sure there are `testthat` tests for any new functions
     * See `For CRAN` steps below
     * `git push origin devel`
