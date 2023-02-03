@@ -19,6 +19,7 @@
 1. Verify everything looks good on the `{tidyCDISC}` [doc site](https://biogen-inc.github.io/tidyCDISC/). Sometimes it doesn't! Note it may need ~ 5 mins after a merge to `master` before it updates too. Fix any issues that arise.
 1. Go back to the `devel` branch and run `usethis::use_version("dev")`, then run `git push origin devel`
 1. Open a new 'Next Release' PR that compares `devel` to `master`
+1. deploy a new demo version of the app to shinyapps.io
 1. create `cran_vxxx` branch based off `master`, used for submission. Any changes they request should be made on this branch.
     * run `usethis::use_cran_comments(open = rlang::is_interactive())`
     * When ready, submit to CRAN for the first time `devtools::release(check = FALSE, args = "--no-build-vignettes")`
