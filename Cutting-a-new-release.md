@@ -11,9 +11,11 @@
     * See `For CRAN` steps below
     * `git push origin devel`
 1. submit PR to merge `devel` into `master` (if it doesn't already exist)
-1. Make sure all flavors of R-CMD-CHECK are passing
+1. Make sure all flavors of R-CMD-CHECK are passing for the PR from `devel` to `master`
     * Check all notes too. See if there is anything "new" you can get rid of
-1. assign a reviewer (or two) to find any issues. 
+    * Note! The R-CMD-CHECK on PRs into `master` is NOT based off `renv.lock` so new issues may arise
+1. assign a reviewer (or two) to do thorough testing to find any issues. 
+    * Temporarily abandon `renv.lock` and update all package dependencies to the latest versions (since that's what CRAN will use) to make sure nothing is broken. User needs to test drive **all functionality** in the app.
  
 
 ## After merge into `master`:
