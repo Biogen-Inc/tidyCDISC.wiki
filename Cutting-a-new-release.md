@@ -9,7 +9,8 @@
     * update authorship
     * make sure there are `testthat` tests for any new functions
     * See `For CRAN` steps below
-    * `git push origin devel`
+    * fix all `TODO` items (that are within scope of the release)
+    * Check all "notes" too. See if there is anything "new" you can prevent or get rid of!
 1. Submit PR to merge `devel` into `master` (if it doesn't already exist)
 1. Make sure all flavors of R-CMD-CHECK are passing for the PR from `devel` to `master`
     * Check all notes too. See if there is anything "new" you can get rid of
