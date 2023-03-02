@@ -10,7 +10,7 @@
     * make sure there are `testthat` tests for any new functions
     * See `For CRAN` steps below
     * `git push origin devel`
-1. submit PR to merge `devel` into `master` (if it doesn't already exist)
+1. Submit PR to merge `devel` into `master` (if it doesn't already exist)
 1. Make sure all flavors of R-CMD-CHECK are passing for the PR from `devel` to `master`
     * Check all notes too. See if there is anything "new" you can get rid of
     * Note! The R-CMD-CHECK on PRs into `master` is NOT based off `renv.lock` so new issues may arise
