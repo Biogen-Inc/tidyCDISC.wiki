@@ -14,7 +14,7 @@
 1. Make sure all flavors of R-CMD-CHECK are passing for the PR from `devel` to `master`
     * Check all notes too. See if there is anything "new" you can get rid of
     * Note! The R-CMD-CHECK on PRs into `master` is NOT based off `renv.lock` so new issues may arise
-1. assign a reviewer (or two) to do thorough testing to find any issues. 
+1. Assign a reviewer (or two) to do thorough testing to find any issues. 
     * Temporarily abandon `renv.lock` and update all package dependencies to the latest versions (since that's what CRAN will use) to make sure nothing is broken. User needs to test drive **all functionality** in the app.
  
 
