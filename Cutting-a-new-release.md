@@ -36,4 +36,5 @@ This section is based off of [r-pkgs.org](https://r-pkgs.org/release.html) and [
 1. Check content of package for missing tags using `tags <- checkhelper::find_missing_tags(); View(tags)`
 1. check spelling with `spelling::spell_check_package()` and after making edits, add uncorrectable words to the wordlist with `spelling::update_wordlist()`
 1. Check URLs with `urlchecker::url_check()` and `urlchecker::url_update()`
+1. Check package via RHub using `cran_chk <- rhub::check_for_cran(check_args = c("--as-cran"))`
 
