@@ -1,5 +1,8 @@
-## Work on `devel` first:
+## First:
+1. Deploy the `demo` branch again, but name it after the current version. For example, if current release on `master` is v0.1.0, then publish to https://rinpharma.shinyapps.io/tidyCDISC_v010/
+2. Make a copy of master called `last_cran`
 
+## Work on `devel`:
 1. Make sure all final PRs are merged into `devel`
 2. Work on a new PR to the `devel` branch
     * run `run_dev.R` to ensure all `.Rd` files are built
