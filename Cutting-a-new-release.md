@@ -19,7 +19,7 @@
     * Check all notes too. See if there is anything "new" you can get rid of
     * Note! The R-CMD-CHECK on PRs into `master` is NOT based off `renv.lock` so new issues may arise
 5. Use `renv::update()` to update `renv.lock`'s packages to the most current versions available on CRAN (since that's what users and the CRAN team will use) to make sure nothing is broken. User needs to test drive **all functionality** in the app.
-6. Repeat 4, then assign a reviewer (or two) to do thorough testing to find any issues. Follow this [testing guide](https://github.com/Biogen-Inc/tidyCDISC/issues/189). If bugs are found, you may need to start over at step 1!
+6. Repeat 4, then assign a reviewer (or two) to do thorough testing to find any issues. Follow this [testing guide](https://github.com/Biogen-Inc/tidyCDISC/wiki/Thorough-testing-of-app-prior-to-release). If bugs are found, you may need to start over at step 1!
  
 
 ## After merge into `master`:
