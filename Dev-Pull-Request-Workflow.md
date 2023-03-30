@@ -1,9 +1,9 @@
 ## General PR Info
-* For development PRs (which are 99% of all PRs), the team works off the `dev` branch.
-* When starting on a new task/issue, base your branch off `dev` to start. 
+* For development PRs (which are 99% of all PRs), the team works off the `devel` branch.
+* When starting on a new task/issue, base your branch off `devel` to start. 
     * when possible, name the branch with your initials and the GitHub issue number you plan to tackle. For example, to tackle issue 199, Aaron Clark would create a branch called `ac-199`.
     * It’s less preferred for you to fork the repo and submit a PR from a branch on your personal GitHub.
-* FYI - when we're ready to release a new version of the package, we'll merge `dev` into `master` and increment the version number to a new minor/major release.
+* FYI - when we're ready to release a new version of the package, we'll merge `devel` into `master` and increment the version number to a new minor/major release.
 * For your first PR, add your info to the `DESCRIPTION` file with role [ctb] which stands for "contributor". With your second PR, update your role to [aut] which stands for "author".
 * For a PR to be eligible for merge, you must have:
     * At least 1 review approval
@@ -11,7 +11,7 @@
     * All GitHub actions workflows passing
 
 ## PR checklist:
-* Submit PR's to `dev` branch.
+* Submit PR's to `devel` branch.
 * If the PR’s is a work-in-progress, please convert it to “draft” until ready for review.
 * Did I Increment the dev version using `usethis::use_version("dev")` and update the NEWS.md file with a bullet point or two describing the changes, linking to the GitHub issue when possible?
 * In the PR body, did I describe the problem or at least reference it using #? This info should be in NEWS.md as well.
